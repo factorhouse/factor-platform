@@ -37,16 +37,6 @@ jobs:
       - name: Download and verify JAR(s)
         run: |
           ./scripts/jar.sh "${{github.event.inputs.manifest}}"
-      - name: Release Factor Platform JDK11 JAR
-        run: |
-          VERSION=${{github.event.inputs.version}}
-          VERSION="${VERSION//./-}"
-          aws s3 cp target/factor-platform-java11-standalone.jar s3://${{ secrets.RELEASES_BUCKET }}/factor-platform-$VERSION-java11.jar
-      - name: Release Factor Platform JDK8 JAR
-        run: |
-          VERSION=${{github.event.inputs.version}}
-          VERSION="${VERSION//./-}"
-          aws s3 cp target/factor-platform-java8-standalone.jar s3://${{ secrets.RELEASES_BUCKET }}/factor-platform-$VERSION-java8.jar
       - name: Release Factor Platform JDK17 JAR
         run: |
           VERSION=${{github.event.inputs.version}}

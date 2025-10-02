@@ -8,8 +8,8 @@ LABEL name="Factor Platform for Distributed Systems" \
       vendor="Factor House" \
       version=$VERSION \
       release=$RELEASE \
-      summary="Kpow is a toolkit for engineers who build, manage, and maintain systems powered by Apache Kafka." \
-      description="Kpow features a rich data-oriented UI, specialized dashboards that deliver instant visibility into Kafka Clusters, Schema Registries, and Connect Installations, and developer tools that allow engineers to get to the heart of their systems quickly."
+      summary="Empower engineers, analysts and business leaders with a platform that unifies management of your entire data ecosystem, starting with Apache Kafka® and Apache Flink®." \
+      description="A unified control plane for real-time data streaming that brings together Apache Kafka®, Apache Flink®, and beyond. Built for scale, engineered for speed. Factor Platform delivers full visibility and control across technologies, regions, and teams."
 
 COPY resources/eula.txt /licenses/eula.txt
 COPY target/factor-platform-java17-standalone.jar /opt/factorhouse/lib/factor-platform.jar

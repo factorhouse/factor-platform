@@ -60,7 +60,7 @@ jobs:
           IMAGE_ID=factorhouse/factor-platform
           IMAGE_TAG=$VERSION
           ./scripts/build_all.sh $VERSION $IMAGE_ID $IMAGE_TAG dockerfile/factor-platform/Dockerfile
-      - name: Build Factor Platform (latets tag)
+      - name: Build Factor Platform (latest tag)
         run: |
           VERSION=${{github.event.inputs.version}}
           IMAGE_ID=factorhouse/factor-platform

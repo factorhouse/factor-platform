@@ -22,7 +22,7 @@ permissions:
 jobs:
   DeployRC:
     runs-on: ubuntu-latest
-    name: Release RC
+    name: Release Factor Platform
     steps:
       - uses: actions/checkout@v4
       - name: Check that we have bumped release number

@@ -45,7 +45,7 @@ Factor Platform is compatible with **Apache Kafka** and **Apache Flink** ecosyst
 It has been tested and verified to work with:
 
 - **Apache Kafka** (1.0 +)
-- **Apache Flink** (1.0 +) ??
+- **Apache Flink** (1.0 +)
 - **Ververica Platform** (Community & Enterprise v2)
 - **Amazon Managed Service for Apache Flink (MSF)**
 - **Amazon MSK** and **MSK Serverless**

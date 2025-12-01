@@ -1,4 +1,4 @@
-FROM amazoncorretto:21.0.9
+FROM amazoncorretto:25.0.1
 
 ARG VERSION
 ARG RELEASE

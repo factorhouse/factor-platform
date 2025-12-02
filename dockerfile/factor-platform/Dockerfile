@@ -12,7 +12,7 @@ LABEL name="Factor Platform for Distributed Systems" \
       description="A unified control plane for real-time data streaming that brings together Apache Kafka®, Apache Flink®, and beyond. Built for scale, engineered for speed. Factor Platform delivers full visibility and control across technologies, regions, and teams."
 
 COPY resources/eula.txt /licenses/eula.txt
-COPY target/factor-platform-java17-standalone.jar /opt/factorhouse/lib/factor-platform.jar
+COPY target/factor-platform-java21-standalone.jar /opt/factorhouse/lib/factor-platform.jar
 COPY resources/entrypoint.sh /usr/local/bin/factor-platform.sh
 
 EXPOSE 3000

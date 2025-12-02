@@ -41,11 +41,11 @@ jobs:
       - name: Download and verify JAR(s)
         run: |
           ./scripts/jar.sh "${{github.event.inputs.manifest}}"
-      - name: Release Factor Platform JDK17 JAR
+      - name: Release Factor Platform JDK21 JAR
         run: |
           VERSION=${{github.event.inputs.version}}
           VERSION="${VERSION//./-}"
-          aws s3 cp target/factor-platform-java17-standalone.jar s3://${{ secrets.RELEASES_BUCKET }}/factor-platform-$VERSION-java17.jar
+          aws s3 cp target/factor-platform-java21-standalone.jar s3://${{ secrets.RELEASES_BUCKET }}/factor-platform-$VERSION-java21.jar
       -
         # Add support for more platforms with QEMU (optional)
         # https://github.com/docker/setup-qemu-action

@@ -45,7 +45,7 @@ jobs:
         run: |
           VERSION=${{github.event.inputs.version}}
           VERSION="${VERSION//./-}"
-          aws s3 cp target/factor-platform-java21-standalone.jar s3://${{ secrets.RELEASES_BUCKET }}/factor-platform-$VERSION-java21.jar
+          aws s3 cp target/platform-java25-standalone.jar s3://${{ secrets.RELEASES_BUCKET }}/platform-$VERSION-java25.jar
       -
         # Add support for more platforms with QEMU (optional)
         # https://github.com/docker/setup-qemu-action

@@ -16,7 +16,7 @@ Dockerfile for [Factor Platform](https://factorhouse.io/platform) - A unified co
 
 <!--- StartReleaseLinks --->
 
-- [96.3, latest](https://github.com/factorhouse/factor-platform/blob/main/dockerfile/factor-platform/Dockerfile)
+- [96.4, latest](https://github.com/factorhouse/factor-platform/blob/main/dockerfile/factor-platform/Dockerfile)
 
 <!--- EndReleaseLinks --->
 
